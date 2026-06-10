@@ -1,1 +1,2 @@
-CREATE or REPLACE view v_manager as SELECT departments.dept_no as Num_dep , departments.dept_name as Nom_dep , dept_manage.r FROM departments JOIN dept_manager ON departments.dept_no = dept_manager.dept_no;
+CREATE or REPLACE view v_manager as SELECT departments.dept_no as Num_dep , departments.dept_name as Nom_dep , employees.first_name as Nom  
+FROM departments JOIN dept_manager ON departments.dept_no = dept_manager.dept_no JOIN employees ON dept_manager.emp_no = employees.emp_no;
